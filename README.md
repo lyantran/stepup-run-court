@@ -25,6 +25,14 @@ Evidence text is explicitly treated as untrusted data in the prompt, reducing pr
 
 Network: **GenLayer Studionet** (`studionet`, chain ID 61999, RPC `https://studio.genlayer.com/api`).
 
+Live demo: https://lyantran.github.io/stepup-run-court/
+
+Deployed contract: `0xF3905BfDe34732e364E9Bd24b21DB2250D764970`
+
+Deploy transaction: `0x13ff2b11312f8d867fa9c904600c6b2779af87ebe83af4653506ccd4cf2f7573`
+
+Verified sample case: `demo-mxrnimzc` — verdict `REWARD`, confidence 90, submit transaction `0xff2f28295cf49560b0226b75458fbc26353299e981ebddb0d4a94fae8edfa626`.
+
 ## Run locally
 
 ```bash
