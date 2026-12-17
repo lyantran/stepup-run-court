@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>StepUp Run Court — GenLayer</title><meta name="description" content="GenLayer Intelligent Contract adjudicates disputed StepUp runs."/>
+<link rel="stylesheet" href="/src/style.css"/></head>
+<body>
+<header><div class="brand"><span>⚖️</span><div><strong>StepUp Run Court</strong><small>Powered by GenLayer Intelligent Contracts</small></div></div>
+<button id="connect">Connect wallet</button></header>
+<main>
+<section class="hero"><p class="eyebrow">FITNESS REWARDS, JUDGED WITH CONTEXT</p><h1>Was that run real?</h1>
+<p>Submit pace, cadence, heart-rate and route evidence. A GenLayer Intelligent Contract asks validators to independently judge the dispute and stores a reward, no-reward, or manual-review verdict on-chain.</p>
+<div class="stats"><div><b id="total">—</b><span>cases decided</span></div><div><b>Studionet</b><span>GenLayer network</span></div><div><b>3</b><span>possible verdicts</span></div></div></section>
+
+<section class="grid">
+<form id="caseForm" class="card"><h2>Open a case</h2>
+<label>Contract address<input id="contract" placeholder="0x… deployed StepUpRunCourt" required pattern="0x[a-fA-F0-9]{40}"/></label>
+<div class="row"><label>Case ID<input name="case_id" required maxlength="64"/></label><label>Runner<input name="runner" required placeholder="@runner"/></label></div>
+<div class="row"><label>Distance (m)<input name="distance_m" type="number" min="1" required value="5000"/></label><label>Duration (sec)<input name="duration_sec" type="number" min="1" required value="1500"/></label></div>
+<div class="row"><label>Cadence (spm)<input name="cadence_spm" type="number" min="0" value="172"/></label><label>Avg heart rate<input name="avg_heart_rate" type="number" min="0" value="158"/></label></div>
+<label>Route evidence<textarea name="route_evidence" rows="4" required>Continuous riverside loop, GPS points every 5 seconds, no teleport gaps, elevation changes match the route.</textarea></label>
+<label>Why was it disputed?<textarea name="dispute_reason" rows="3" required>Reward was withheld after an unusually fast final kilometre.</textarea></label>
+<div id="preview" class="preview"></div>
+<button class="primary" type="submit">Submit to GenLayer court</button>
+<p class="note">Your wallet signs the transaction. No private key is requested or stored by this app.</p>
+</form>
+
+<section class="card"><div class="head"><h2>On-chain cases</h2><button id="refresh" type="button">Refresh</button></div>
+<div id="status" role="status">Enter the deployed contract address, connect a wallet, then refresh.</div>
+<div id="cases"></div></section>
+</section>
+<section class="how"><h2>How consensus works</h2><ol><li><b>Evidence</b><span>Deterministic pace and plausibility flags are calculated in the contract.</span></li><li><b>Leader</b><span>An LLM judges the complete evidence and returns a structured verdict.</span></li><li><b>Validators</b><span>Each validator independently re-judges; verdict must match and confidence stay within 20 points.</span></li><li><b>Record</b><span>Only the consensus decision is stored and shown here.</span></li></ol></section>
+</main><footer>StepUp Run Court · Independent demo, not affiliated with StepUp or GenLayer.</footer>
+<script type="module" src="/src/main.js"></script></body></html>
