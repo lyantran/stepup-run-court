@@ -4,13 +4,17 @@
 
 **One-liner:** A GenLayer Intelligent Contract court that judges disputed fitness-reward runs from pace, cadence, heart-rate, and route evidence, then stores a consensus reward / no-reward / manual-review verdict on-chain.
 
-**GitHub:** TODO_PUBLIC_REPO_URL
+**GitHub:** https://github.com/lyantran/stepup-run-court
 
-**Live demo:** TODO_PUBLIC_DEMO_URL
+**Live demo:** https://lyantran.github.io/stepup-run-court/
 
-**Contract:** TODO_DEPLOYED_CONTRACT_ADDRESS (GenLayer Studionet)
+**Contract:** 0xF3905BfDe34732e364E9Bd24b21DB2250D764970 (GenLayer Studionet)
 
 **Video:** TODO_45S_VIDEO_URL
+
+**Deploy transaction:** `0x13ff2b11312f8d867fa9c904600c6b2779af87ebe83af4653506ccd4cf2f7573`
+
+**Verified sample case:** `demo-mxrnimzc` — `REWARD`, confidence 90, submit transaction `0xff2f28295cf49560b0226b75458fbc26353299e981ebddb0d4a94fae8edfa626`.
 
 ## Description
 
