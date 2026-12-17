@@ -5,7 +5,7 @@ import { TransactionHashVariant } from 'genlayer-js/types';
 const $ = (s) => document.querySelector(s);
 const form = $('#caseForm'), statusEl = $('#status'), casesEl = $('#cases');
 let account = null;
-const configured = import.meta.env.VITE_CONTRACT_ADDRESS || localStorage.getItem('stepup-contract') || '';
+const configured = import.meta.env.VITE_CONTRACT_ADDRESS || localStorage.getItem('stepup-contract') || '0xF3905BfDe34732e364E9Bd24b21DB2250D764970';
 $('#contract').value = configured;
 form.case_id.value = `case-${Date.now().toString(36)}`;
 
